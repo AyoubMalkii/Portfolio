@@ -242,39 +242,6 @@
     "verify": "https://coursera.org/verify/V7WUWYEQ2AMJ"
   },
   {
-    "title": "Study Skills for University Success",
-    "issuer": "University of California, Irvine",
-    "date": "Nov 2022",
-    "sort": "2022-11-04",
-    "category": "course",
-    "note": "",
-    "thumb": "assets/certificates/study-skills-for-university-success-thumb.webp",
-    "image": "assets/certificates/study-skills-for-university-success.jpg",
-    "verify": "https://coursera.org/verify/BDMPJW4QEF6Q"
-  },
-  {
-    "title": "Advanced Writing",
-    "issuer": "University of California, Irvine",
-    "date": "Oct 2022",
-    "sort": "2022-10-30",
-    "category": "course",
-    "note": "",
-    "thumb": "assets/certificates/advanced-writing-thumb.webp",
-    "image": "assets/certificates/advanced-writing.jpg",
-    "verify": "https://coursera.org/verify/5YDM5NXXSBPX"
-  },
-  {
-    "title": "Introduction to Research for Essay Writing",
-    "issuer": "University of California, Irvine",
-    "date": "Oct 2022",
-    "sort": "2022-10-30",
-    "category": "course",
-    "note": "",
-    "thumb": "assets/certificates/introduction-to-research-for-essay-writing-thumb.webp",
-    "image": "assets/certificates/introduction-to-research-for-essay-writing.jpg",
-    "verify": "https://coursera.org/verify/VNP9587EE3KV"
-  },
-  {
     "title": "Programming Fundamentals",
     "issuer": "Duke University",
     "date": "Oct 2022",
@@ -284,16 +251,5 @@
     "thumb": "assets/certificates/programming-fundamentals-thumb.webp",
     "image": "assets/certificates/programming-fundamentals.jpg",
     "verify": "https://coursera.org/verify/CCDG44U6YTS2"
-  },
-  {
-    "title": "Grammar and Punctuation",
-    "issuer": "University of California, Irvine",
-    "date": "Sep 2022",
-    "sort": "2022-09-27",
-    "category": "course",
-    "note": "",
-    "thumb": "assets/certificates/grammar-and-punctuation-thumb.webp",
-    "image": "assets/certificates/grammar-and-punctuation.jpg",
-    "verify": "https://coursera.org/verify/FECHQSZNCJHN"
   }
 ]

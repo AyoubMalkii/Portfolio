@@ -6,7 +6,7 @@ Personal portfolio site: a static HTML/CSS page, hosted on Cloudflare Pages at h
 - `public/index.html`: the page
 - `public/style.css`, `public/main.js`: styles, the mobile menu, and the Events section
 - `public/events.json`: the list of events shown in "Events & Activities"
-- `public/assets/`: CV, favicon and event photos (`assets/events/`)
+- `public/assets/`: CVs (EN and FR), favicon and event photos (`assets/events/`)
 - `public/_headers`: security headers applied by Cloudflare
 
 No build step: Cloudflare Pages publishes the `public/` folder (build output directory `public`) and serves `404.html` for missing pages. Every push to `main` redeploys the site.

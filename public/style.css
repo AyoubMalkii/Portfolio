@@ -199,3 +199,8 @@ h3 { font-size: 18px; margin: 0 0 4px; }
   .cursor { animation: none; }
   .btn, .card, .event-photos img, .cert-thumb img { transition: none; }
 }
+
+/* Freelance profile links in the timeline and status line */
+.timeline .links { display: flex; flex-wrap: wrap; gap: 16px; margin: 10px 0 0; }
+.timeline .links .link { font-weight: 600; font-size: 14px; }
+.status a { color: var(--accent-2); font-weight: 600; }
